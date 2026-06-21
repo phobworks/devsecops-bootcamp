@@ -1,0 +1,17 @@
+name: DevSecOps Bootcamp CI
+
+on:
+  push:
+    branches:
+      - master
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Display Message
+        run: echo "My first GitHub Action pipeline is running!"
